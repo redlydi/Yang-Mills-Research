@@ -1,0 +1,10 @@
+h=0.01 sign=+1 residual=1e-16 d1=-2.22e-12 d2=3.99988753 expected=3.99988750
+h=0.01 sign=-1 residual=1e-16 d1=0 d2=11.99986230 expected=11.99986250
+h=1 sign=+1 residual=1e-16 d1=2.22e-12 d2=2.87298341 expected=2.87298335
+h=1 sign=-1 residual=1e-16 d1=2.22e-12 d2=10.61894985 expected=10.61895004
+h=1.7320508 sign=+1 residual=1.1e-16 d1=0 d2=0.60555130 expected=0.60555128
+h=1.7320508 sign=-1 residual=1.1e-16 d1=0 d2=7.81665364 expected=7.81665383
+L3.18 with K=4s and sum(kappa)=16
+h=1 sign=+1 residual=1.2e-16 d1=0 d2=-4.87298450 expected=-4.87298335
+h=1 sign=-1 residual=1.2e-16 d1=0 d2=2.87297990 expected=2.87298335
+All assertions passed.

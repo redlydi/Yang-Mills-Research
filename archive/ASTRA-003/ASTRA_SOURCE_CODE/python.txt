@@ -1,0 +1,9 @@
+Python 3.12.16 binary64
+exact barrier upper = 6707/9900
+exact trial lower = 505437803/699840000
+n = 1 core,plaquettes,private = 4 18 12 W/h^2 = [0.401235963, 0.401235963]
+n = 2 core,plaquettes,private = 20 78 48 W/h^2 = [0.722220147, 0.722220147]
+n = 3 core,plaquettes,private = 20 78 48 W/h^2 = [0.722220147, 0.722220147]
+n = 5 core,plaquettes,private = 20 78 48 W/h^2 = [0.722220147, 0.722220147]
+n = 8 core,plaquettes,private = 20 78 48 W/h^2 = [0.722220147, 0.722220147]
+All assertions passed. The n=1 line uses the same alpha solely to test geometry.

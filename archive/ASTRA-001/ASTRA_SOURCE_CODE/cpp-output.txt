@@ -1,0 +1,3 @@
+80 local torus checks passed. Energy <= 149/12.
+AGM coefficient 1.198140234736
+Threshold 0.02754474272931
